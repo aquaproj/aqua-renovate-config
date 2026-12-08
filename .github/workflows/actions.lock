@@ -8,7 +8,7 @@ workflows:
         - 'suzuki-shunsuke/actionlint-action@v0.2.2'
     '.github/workflows/autofix.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'aquaproj/aqua-installer@v4.1.2'
+        - 'aquaproj/aqua-installer@v4.2.0'
         - 'autofix-ci/action@v1.3.4'
     '.github/workflows/check-commit-signing.yaml': []
     '.github/workflows/test.yaml': []
@@ -30,9 +30,9 @@ dependencies:
         commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'
         owner_id: 44036562
         repo_id: 189476904
-    'aquaproj/aqua-installer@v4.1.2':
-        ref: 'v4.1.2'
-        commit: 'sha1-b8be739961814ee66b9e0d505f4d5de0d2eff047'
+    'aquaproj/aqua-installer@v4.2.0':
+        ref: 'v4.2.0'
+        commit: 'sha1-c4b4103e24fc1a5271e45efb5e80190c7871362a'
         owner_id: 95116411
         repo_id: 400140776
     'autofix-ci/action@v1.3.4':
