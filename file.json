@@ -693,6 +693,13 @@
             "ryan-pip/dbt-fusion-versions"
          ],
          "versioning": "semver"
+      },
+      {
+         "matchCurrentValue": "/^\\d{4}-\\d{2}-\\d{2}$/",
+         "matchFileNames": [
+            "/{{arg0}}/"
+         ],
+         "versioning": "regex:^(?<major>\\d{4})-(?<minor>\\d{2})-(?<patch>\\d{2})$"
       }
    ]
 }
