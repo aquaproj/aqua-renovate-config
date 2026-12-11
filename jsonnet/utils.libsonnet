@@ -297,5 +297,12 @@
       versioning: 'semver',
       changelogUrl: 'https://github.com/dbt-labs/dbt-fusion/blob/main/CHANGELOG.md',
     },
+    // Versions like 2026-12-07 (e.g. rust-lang/rust-analyzer) can't be compared by the default versioning semver-coerced.
+    // https://github.com/aquaproj/aqua-renovate-config/issues/1373
+    {
+      matchFileNames: matchFileNames,
+      matchCurrentValue: '/^\\d{4}-\\d{2}-\\d{2}$/',
+      versioning: 'regex:^(?<major>\\d{4})-(?<minor>\\d{2})-(?<patch>\\d{2})$',
+    },
   ],
 }
